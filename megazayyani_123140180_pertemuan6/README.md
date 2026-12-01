@@ -142,7 +142,3 @@ pyramid_mahasiswa/                        ← [B] root proyek
     └── views/
         └── matakuliah.py                 [BARU]
 ```
-
-## Catatan
-
-[OPSIONAL: kendala yang dihadapi dan keputusan desain, mis. duplikat kode_mk ditolak dengan 400]
